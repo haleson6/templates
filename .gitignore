@@ -1,0 +1,4 @@
+# templates (haleson6) local ignores
+target/
+dist/
+*.swp
